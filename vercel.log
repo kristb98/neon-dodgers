@@ -1,0 +1,2 @@
+Vercel CLI 56.3.1 (Node.js 20.10.0)
+Error: An unexpected error occurred while trying to read the config in "~/Library/Application Support/com.vercel.cli/config.json" EPERM: operation not permitted, open '/Users/fekenbaboyan/Library/Application Support/com.vercel.cli/config.json'
